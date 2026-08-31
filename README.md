@@ -1,2 +1,10 @@
-# Calcolatore-lordo-netto
-Calcolatore RAL → netto 2026 per dipendenti privati: IRPEF a scaglioni, contributi INPS, detrazioni lavoro, cuneo fiscale e addizionali regionali/comunali.
+# Calcolatore RAL → Netto 2026
+
+Prototipo React che stima lo stipendio netto annuale e mensile a partire dalla RAL,
+per un dipendente privato a tempo indeterminato residente a Milano.
+
+## Avvio
+
+```bash
+npm install
+npm run dev
